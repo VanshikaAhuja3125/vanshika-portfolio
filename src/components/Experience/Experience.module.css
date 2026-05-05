@@ -1,0 +1,67 @@
+.timeline {
+    position: relative;
+    padding-left: 32px;
+  }
+  
+  .timeline::before {
+    content: "";
+    position: absolute;
+    left: 8px; top: 0; bottom: 0;
+    width: 2px;
+    background: #6c63ff30;
+  }
+  
+  .item {
+    position: relative;
+    margin-bottom: 48px;
+  }
+  
+  .item:last-child { margin-bottom: 0; }
+  
+  .dot {
+    position: absolute;
+    left: -28px;
+    top: 6px;
+    width: 14px;
+    height: 14px;
+    background: var(--primary);
+    border-radius: 50%;
+    border: 3px solid var(--dark);
+  }
+  
+  .date {
+    font-size: 13px;
+    color: var(--primary);
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  
+  .role {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+  
+  .company {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 16px;
+  }
+  
+  .points { list-style: none; }
+  
+  .point {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+    padding-left: 20px;
+    position: relative;
+  }
+  
+  .point::before {
+    content: "→";
+    position: absolute;
+    left: 0;
+    color: var(--primary);
+  }

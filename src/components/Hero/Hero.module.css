@@ -1,0 +1,74 @@
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 120px 48px 80px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  
+  .badge {
+    display: inline-block;
+    background: #6c63ff20;
+    color: var(--primary);
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    border: 1px solid #6c63ff40;
+    margin-bottom: 20px;
+    width: fit-content;
+  }
+  
+  .title {
+    font-size: 56px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 16px;
+  }
+  
+  .highlight { color: var(--primary); }
+  
+  .subtitle {
+    font-size: 18px;
+    color: var(--muted);
+    max-width: 580px;
+    line-height: 1.7;
+    margin-bottom: 36px;
+  }
+  
+  .btns {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  
+  .stats {
+    display: flex;
+    gap: 48px;
+    margin-top: 64px;
+    flex-wrap: wrap;
+  }
+  
+  .statItem {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .statNum {
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--primary);
+  }
+  
+  .statLabel {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+  
+  @media (max-width: 768px) {
+    .hero  { padding: 100px 20px 60px; }
+    .title { font-size: 36px; }
+    .stats { gap: 24px; }
+  }
